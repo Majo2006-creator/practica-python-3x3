@@ -1,5 +1,5 @@
 # practica-python-3x3
-EJERCICIO DE LO APRENDIDO
+Agregar programas de búsqueda y ordenación en matrices 3x3
 # Programa 1: Búsqueda en Arreglo Multidimensional
 
 def buscar_valor(matriz, valor):
